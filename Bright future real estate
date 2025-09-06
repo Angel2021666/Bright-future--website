@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bright Future Real Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Bright Future Real Estate</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <h1>Contact Us</h1>
+        <p>Phone/WhatsApp: <a href="tel:+917665890816">+91 76658 90816</a></p>
+        <p>Email: <a href="mailto:brightfuture@example.com">brightfuture@example.com</a></p>
+        <p>Location: Alwar, Rajasthan</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Bright Future Real Estate. All rights reserved.</p>
+    </footer>
+</body>
+</html>
